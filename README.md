@@ -1,32 +1,80 @@
-# React + TypeScript + Vite
+# 🖼️ Image Compression Analyzer
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern web application that allows users to upload images, compare different compression levels, and analyze compression statistics in real time. The application provides a side-by-side comparison of the original and compressed images, displays useful compression metrics, and enables downloading the optimized image.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* Upload images using drag-and-drop or file browser
+* Supports JPG, JPEG, PNG, and WebP formats
+* Adjust compression quality with a real-time slider
+* Preset compression levels (Low, Medium, High, Maximum)
+* Side-by-side comparison of original and compressed images
+* Live compression preview
+* Displays detailed image statistics:
 
-## React Compiler
+  * Original File Size
+  * Compressed File Size
+  * Compression Ratio
+  * Space Saved
+  * Image Dimensions
+  * File Format
+  * Estimated Quality Loss
+  * Percentage Reduction
+* Download compressed images
+* Reset functionality
+* Responsive design for desktop and mobile
+* Dark mode support
+* Client-side image processing (no server upload required)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the Oxlint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+* React
+* Vite
+* TypeScript
+* Tailwind CSS
+* HTML5 Canvas API
+* React Hooks
+* Lucide React
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+---
+
+## 📂 Project Structure
+
+```text
+src/
+│── components/
+│   ├── Header
+│   ├── UploadArea
+│   ├── CompressionSlider
+│   ├── ImageComparison
+│   ├── MetricsCard
+│   ├── DownloadButton
+│   └── Footer
+│
+│── hooks/
+│
+│── utils/
+│   ├── imageCompression.ts
+│   └── imageMetrics.ts
+│
+│── types/
+│
+├── App.tsx
+└── main.tsx
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## 📊 Compression Metrics
+
+The application calculates and displays:
+
+* Original File Size
+* Compressed File Size
+* Compression Ratio
+* Space Saved
+* Image Width
+* Image Height
+* Image Format
+* Estimated Quality Loss
+* Percentage Reduction
